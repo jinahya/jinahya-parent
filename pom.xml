@@ -6,7 +6,7 @@
     <groupId>io.github.jinahya</groupId>
     <artifactId>central-parent</artifactId>
     <!-- https://central.sonatype.com/artifact/io.github.jinahya/central-parent/versions -->
-    <version>0.1.7</version>
+    <version>0.1.8</version>
   </parent>
 
   <groupId>io.github.jinahya</groupId>
